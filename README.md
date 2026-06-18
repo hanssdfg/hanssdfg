@@ -57,7 +57,7 @@ Embedded systems project focused on automotive communication and controller inte
 
 ## 📫 Connect With Me
 
-LinkedIn: [www.linkedin.com/in/hanna-varughese](http://www.linkedin.com/in/hanna-varughese)
+LinkedIn: [www.linkedin.com/in/hanna-varughese](https://www.linkedin.com/in/hanna-varughese-b28b62292/)
 
 Email: [hanna.varughese@btech.christuniversity.in](mailto:hanna.varughese@btech.christuniversity.in)
 
